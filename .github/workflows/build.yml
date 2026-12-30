@@ -36,7 +36,7 @@ jobs:
           echo "Using SDK: $SDK_PATH"
 
       - name: Build package
-        run: make package FINALPACKAGE=1
+        run: make package FINALPACKAGE=1 TARGET="iphone:clang:$(xcrun --sdk iphoneos --show-sdk-version):15.0"
 
       - name: Inspect package
         run: |
